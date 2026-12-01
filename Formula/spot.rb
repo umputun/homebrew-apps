@@ -5,13 +5,13 @@
 class Spot < Formula
   desc "Spot (aka spotctl) is a powerful and easy-to-use tool for effortless deployment and configuration management."
   homepage "https://spotctl.com/"
-  version "1.20.1"
+  version "1.21.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/umputun/spot/releases/download/v1.20.1/spot_v1.20.1_macos_x86_64.tar.gz"
-      sha256 "6312977cef69c8dc28bbdf13f948d3465b817fef3aac45c9e47c49f89f668c2f"
+      url "https://github.com/umputun/spot/releases/download/v1.21.0/spot_v1.21.0_macos_x86_64.tar.gz"
+      sha256 "e31d482aefc8814b88cd6866d8975f2dff88ec9d0481ed1af7e153b54081c0b3"
 
       define_method(:install) do
         bin.install "spot"
@@ -25,8 +25,8 @@ class Spot < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/umputun/spot/releases/download/v1.20.1/spot_v1.20.1_macos_arm64.tar.gz"
-      sha256 "249f09c41acb567bbae0c3caa9ff2e4449a10f91953fbc8b4b08127c70285ebf"
+      url "https://github.com/umputun/spot/releases/download/v1.21.0/spot_v1.21.0_macos_arm64.tar.gz"
+      sha256 "eead92a0579c366c4413814b2d2e0e66d83d6f6f173765515031552dce5157c0"
 
       define_method(:install) do
         bin.install "spot"
@@ -43,8 +43,8 @@ class Spot < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/umputun/spot/releases/download/v1.20.1/spot_v1.20.1_linux_x86_64.tar.gz"
-      sha256 "5c57fa7e9ab8d402634b23c73d8c6a21207f1218a77f815b130c9d0380e6539e"
+      url "https://github.com/umputun/spot/releases/download/v1.21.0/spot_v1.21.0_linux_x86_64.tar.gz"
+      sha256 "1df2cc60f0cc57ce001c279c5aa2c481a12287b2d939fddbf22a6ae2e18238d7"
       define_method(:install) do
         bin.install "spot"
         bin.install "spot-secrets"
@@ -57,8 +57,8 @@ class Spot < Formula
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/umputun/spot/releases/download/v1.20.1/spot_v1.20.1_linux_arm.tar.gz"
-      sha256 "95b3077f9565c17fa06ff281bd8e826d5509d0f46c8ee6216723ef603093aa1b"
+      url "https://github.com/umputun/spot/releases/download/v1.21.0/spot_v1.21.0_linux_arm.tar.gz"
+      sha256 "369c8fdcd5ff99cbe40b94834f89db1467a788db3ba5d9f5cbe0439d9fe5fff7"
       define_method(:install) do
         bin.install "spot"
         bin.install "spot-secrets"
@@ -71,8 +71,8 @@ class Spot < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/umputun/spot/releases/download/v1.20.1/spot_v1.20.1_linux_arm64.tar.gz"
-      sha256 "56085c7b5fd3c6efa27bc48c8e890d31856b8bb4cc951bcf01bd76c1c669d7d2"
+      url "https://github.com/umputun/spot/releases/download/v1.21.0/spot_v1.21.0_linux_arm64.tar.gz"
+      sha256 "150b5649a6d03bde4d688899f95559e52722e49fca3cadf0a0712f1d5965c284"
       define_method(:install) do
         bin.install "spot"
         bin.install "spot-secrets"
