@@ -5,13 +5,13 @@
 class Stash < Formula
   desc "Lightweight key-value configuration service for centralized config management"
   homepage "https://github.com/umputun/stash"
-  version "0.22.2"
+  version "0.22.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/umputun/stash/releases/download/v0.22.2/stash_v0.22.2_macos_x86_64.tar.gz"
-      sha256 "0e61aae3106f64dce40a8b7a79a4a9d1035b747b01bc0da8092d4ddfb620c5c7"
+      url "https://github.com/umputun/stash/releases/download/v0.22.3/stash_v0.22.3_macos_x86_64.tar.gz"
+      sha256 "ae9c6bb1c787601883428e5bb8894666eb2d0c8d612b20e14257d31a29a75ba3"
 
       def install
         bin.install "stash"
@@ -21,8 +21,8 @@ class Stash < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/umputun/stash/releases/download/v0.22.2/stash_v0.22.2_macos_arm64.tar.gz"
-      sha256 "8505a7f7371ee4fb9c08a67f498a26dfb522069d25e74c6f51e4f9884ace7db3"
+      url "https://github.com/umputun/stash/releases/download/v0.22.3/stash_v0.22.3_macos_arm64.tar.gz"
+      sha256 "e42fe99f4a0d9be5c7e73e6525cb5d8ad6200d41dbb5cd17a58edde4db12f0ea"
 
       def install
         bin.install "stash"
@@ -35,8 +35,8 @@ class Stash < Formula
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/umputun/stash/releases/download/v0.22.2/stash_v0.22.2_linux_x86_64.tar.gz"
-      sha256 "317ad6ecb0915f1f365b7d89488d2933cb51e634ae9e4060566b3a97f0cf1cfe"
+      url "https://github.com/umputun/stash/releases/download/v0.22.3/stash_v0.22.3_linux_x86_64.tar.gz"
+      sha256 "33f38e8dfae603052f7ddbe2a29693541eb9dcd419eae2f08e00ae9488a79a5c"
 
       def install
         bin.install "stash"
@@ -46,8 +46,8 @@ class Stash < Formula
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/umputun/stash/releases/download/v0.22.2/stash_v0.22.2_linux_arm.tar.gz"
-      sha256 "89c0766ef040adc0ee233bccc0f6282c79a650fac1d82cbdbb9e77693230ea2d"
+      url "https://github.com/umputun/stash/releases/download/v0.22.3/stash_v0.22.3_linux_arm.tar.gz"
+      sha256 "2c8dd26d3b956a8bfa6cf0f08e48afd9dc800d215fcf5a52151f70d01b775144"
 
       def install
         bin.install "stash"
@@ -57,8 +57,8 @@ class Stash < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/umputun/stash/releases/download/v0.22.2/stash_v0.22.2_linux_arm64.tar.gz"
-      sha256 "c32d6e33f046910ebf70066efa35c0443ff95c8b994d3d5cbf7dfe1029809005"
+      url "https://github.com/umputun/stash/releases/download/v0.22.3/stash_v0.22.3_linux_arm64.tar.gz"
+      sha256 "0ff1515846bd5d20be6159d1938ff88654c436ef768d1ed0f44bfe029cbdcae0"
 
       def install
         bin.install "stash"
