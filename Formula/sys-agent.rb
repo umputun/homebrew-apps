@@ -5,13 +5,13 @@
 class SysAgent < Formula
   desc "SysAgent is a simple service reporting server status via HTTP GET request. It is useful for monitoring and debugging purposes, but usually used as a part of some other monitoring system collecting data and serving it."
   homepage "https://sys-agent.umputun.dev"
-  version "1.7.2"
+  version "1.7.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/umputun/sys-agent/releases/download/v1.7.2/sys-agent_v1.7.2_macos_x86_64.tar.gz"
-      sha256 "e37ba9a9c0d1117564c27e50bad7d661aa8af6adee59127e5dd8210176ce88f9"
+      url "https://github.com/umputun/sys-agent/releases/download/v1.7.3/sys-agent_v1.7.3_macos_x86_64.tar.gz"
+      sha256 "9f40c21f33ee805eee933fd5b15bd8e2943ae63e847d1435cf6d5ac5db508d8e"
 
       def install
         bin.install "sys-agent"
@@ -21,8 +21,8 @@ class SysAgent < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/umputun/sys-agent/releases/download/v1.7.2/sys-agent_v1.7.2_macos_arm64.tar.gz"
-      sha256 "42654293d1dd0555e6bf513d69c0968f49bd507313d9f35ef1b3d6e470614792"
+      url "https://github.com/umputun/sys-agent/releases/download/v1.7.3/sys-agent_v1.7.3_macos_arm64.tar.gz"
+      sha256 "33ebffe760dbc7b12cf716287edf966138ada683eb1b5014604ba7a7baafd052"
 
       def install
         bin.install "sys-agent"
@@ -35,8 +35,8 @@ class SysAgent < Formula
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/umputun/sys-agent/releases/download/v1.7.2/sys-agent_v1.7.2_linux_x86_64.tar.gz"
-      sha256 "885c3a610aea665db6047f17ac6d706ce3b37cec4a8c3a58e47b7dd58f1f2e0e"
+      url "https://github.com/umputun/sys-agent/releases/download/v1.7.3/sys-agent_v1.7.3_linux_x86_64.tar.gz"
+      sha256 "dbf571330d6da3b1b3c46138cf3b99339887b1be5dacf899d8783c39109f658a"
 
       def install
         bin.install "sys-agent"
@@ -46,8 +46,8 @@ class SysAgent < Formula
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/umputun/sys-agent/releases/download/v1.7.2/sys-agent_v1.7.2_linux_arm.tar.gz"
-      sha256 "e69afc7acc034364a78f76a96e7f0398b7c25b7eefc20732e03712294819f044"
+      url "https://github.com/umputun/sys-agent/releases/download/v1.7.3/sys-agent_v1.7.3_linux_arm.tar.gz"
+      sha256 "91e6ee7c8a81b209a3384b0376d22fc5426aaab106c8bb2459d1dedd8e4cc4b1"
 
       def install
         bin.install "sys-agent"
@@ -57,8 +57,8 @@ class SysAgent < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/umputun/sys-agent/releases/download/v1.7.2/sys-agent_v1.7.2_linux_arm64.tar.gz"
-      sha256 "6ba272a72f6d53a57ee16e98671cc65ed1cf2dbb72a729182966060a7e9557e5"
+      url "https://github.com/umputun/sys-agent/releases/download/v1.7.3/sys-agent_v1.7.3_linux_arm64.tar.gz"
+      sha256 "e2d4bec147fbd7c27d1022d17595cb92bfe4d08e3c76c05b77b33943507abdd4"
 
       def install
         bin.install "sys-agent"
