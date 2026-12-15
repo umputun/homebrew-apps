@@ -2,8 +2,8 @@
 # umputun/homebrew-apps (Casks/agterm.rb) on first publish and rewrites the
 # version + sha256 lines on every release.
 cask "agterm" do
-  version "0.46.1"
-  sha256 "a885a3e8ac5d277115311812ebf8ad0f0dc4748e9079461788f8400090510b07"
+  version "0.47.0"
+  sha256 "994494045802cac19f0510b71c781a361c098e4f61d6b42c879b7ae0219b7d04"
 
   url "https://github.com/umputun/agterm/releases/download/v#{version}/agterm-#{version}.dmg"
   name "agterm"
