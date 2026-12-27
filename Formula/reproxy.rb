@@ -5,13 +5,13 @@
 class Reproxy < Formula
   desc "Simple edge HTTP(s) reverse proxy with automatic SSL"
   homepage "https://reproxy.io"
-  version "1.7.7"
+  version "1.7.8"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/umputun/reproxy/releases/download/v1.7.7/reproxy_v1.7.7_macos_amd64.tar.gz"
-      sha256 "9ecd1b6ad50b747ca37dc16af1958322bda8e04acae976c9530997964c2efaf7"
+      url "https://github.com/umputun/reproxy/releases/download/v1.7.8/reproxy_v1.7.8_macos_amd64.tar.gz"
+      sha256 "1ba73e373112ba2e0b55ccddd1934e4f7b3a98c4a33453d2c18cc1e5779a308d"
 
       define_method(:install) do
         bin.install "reproxy"
@@ -21,8 +21,8 @@ class Reproxy < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/umputun/reproxy/releases/download/v1.7.7/reproxy_v1.7.7_macos_arm64.tar.gz"
-      sha256 "408e5ae38471f4d0a2b657710179316968faceeda67bacec06e720b2164c4933"
+      url "https://github.com/umputun/reproxy/releases/download/v1.7.8/reproxy_v1.7.8_macos_arm64.tar.gz"
+      sha256 "d3806c5998d8668d390e9c03a8691adbba0cc88c2a18253dc2b60177d303af55"
 
       define_method(:install) do
         bin.install "reproxy"
@@ -35,8 +35,8 @@ class Reproxy < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/umputun/reproxy/releases/download/v1.7.7/reproxy_v1.7.7_linux_amd64.tar.gz"
-      sha256 "84df54bf1bd122f706efdda610b0b6f687598a981de708693ab3cb402897c069"
+      url "https://github.com/umputun/reproxy/releases/download/v1.7.8/reproxy_v1.7.8_linux_amd64.tar.gz"
+      sha256 "3cbb7e2dbab98bdca1c2a24a1146f6e702b7e1b6e577cd231f1cd22534aae6c9"
       define_method(:install) do
         bin.install "reproxy"
         bash_completion.install "completions/reproxy.bash" => "reproxy"
@@ -45,8 +45,8 @@ class Reproxy < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/umputun/reproxy/releases/download/v1.7.7/reproxy_v1.7.7_linux_arm64.tar.gz"
-      sha256 "93bd57b99f334b9e488dddea6f47343fe6811f1f66b722c2c9b51c05d5472d79"
+      url "https://github.com/umputun/reproxy/releases/download/v1.7.8/reproxy_v1.7.8_linux_arm64.tar.gz"
+      sha256 "cfc93879bab69cbf90c765b03b8b86be90139f123ff861954851c5828ad5b07b"
       define_method(:install) do
         bin.install "reproxy"
         bash_completion.install "completions/reproxy.bash" => "reproxy"
