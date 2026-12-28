@@ -5,51 +5,66 @@
 class LocalDocsMcp < Formula
   desc "MCP server for local documentation access"
   homepage "https://github.com/umputun/local-docs-mcp"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/umputun/local-docs-mcp/releases/download/v0.2.0/local-docs-mcp_v0.2.0_macos_x86_64.tar.gz"
-      sha256 "4ed7fd42092b4dff7caf78f350b55cdf5d7f5a4beaa243905b0051c9789dac01"
+      url "https://github.com/umputun/local-docs-mcp/releases/download/v0.2.1/local-docs-mcp_v0.2.1_macos_x86_64.tar.gz"
+      sha256 "c0b4fc6d2f34c37339fd9f72295df94a38cad069433f8e7ed5d81cdca2e47f2a"
 
       def install
         bin.install "local-docs-mcp"
+        bash_completion.install "completions/local-docs-mcp.bash" => "local-docs-mcp"
+        zsh_completion.install "completions/local-docs-mcp.zsh" => "_local-docs-mcp"
+        fish_completion.install "completions/local-docs-mcp.fish" => "local-docs-mcp.fish"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/umputun/local-docs-mcp/releases/download/v0.2.0/local-docs-mcp_v0.2.0_macos_arm64.tar.gz"
-      sha256 "58bda1ec9f8ae8a78af4d7b1995043bfeb1b41d79b6298e1e0f0f9b00c3acf59"
+      url "https://github.com/umputun/local-docs-mcp/releases/download/v0.2.1/local-docs-mcp_v0.2.1_macos_arm64.tar.gz"
+      sha256 "3be8f682ad91089df705a767d7797109e49e63757b3d3c5f3f2f58f301dbfc0c"
 
       def install
         bin.install "local-docs-mcp"
+        bash_completion.install "completions/local-docs-mcp.bash" => "local-docs-mcp"
+        zsh_completion.install "completions/local-docs-mcp.zsh" => "_local-docs-mcp"
+        fish_completion.install "completions/local-docs-mcp.fish" => "local-docs-mcp.fish"
       end
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/umputun/local-docs-mcp/releases/download/v0.2.0/local-docs-mcp_v0.2.0_linux_x86_64.tar.gz"
-      sha256 "68181d6c3f661ebe7a31eeefe6d6951f26a6655f96326a11e1e4600063514c87"
+      url "https://github.com/umputun/local-docs-mcp/releases/download/v0.2.1/local-docs-mcp_v0.2.1_linux_x86_64.tar.gz"
+      sha256 "9e137f4a6a78d1aeecd08ee58cb93208984f05d117652355b66ce6ab39c5a1e9"
 
       def install
         bin.install "local-docs-mcp"
+        bash_completion.install "completions/local-docs-mcp.bash" => "local-docs-mcp"
+        zsh_completion.install "completions/local-docs-mcp.zsh" => "_local-docs-mcp"
+        fish_completion.install "completions/local-docs-mcp.fish" => "local-docs-mcp.fish"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/umputun/local-docs-mcp/releases/download/v0.2.0/local-docs-mcp_v0.2.0_linux_arm.tar.gz"
-      sha256 "ff33ebc53b4d16a2f36f0dbd99fa947b3a169002b8030e534cafbbca2a0336e3"
+      url "https://github.com/umputun/local-docs-mcp/releases/download/v0.2.1/local-docs-mcp_v0.2.1_linux_arm.tar.gz"
+      sha256 "687ed6f5c8c904a663e004821709f4f1dccc463055e4c99ebfe00c538df05119"
 
       def install
         bin.install "local-docs-mcp"
+        bash_completion.install "completions/local-docs-mcp.bash" => "local-docs-mcp"
+        zsh_completion.install "completions/local-docs-mcp.zsh" => "_local-docs-mcp"
+        fish_completion.install "completions/local-docs-mcp.fish" => "local-docs-mcp.fish"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/umputun/local-docs-mcp/releases/download/v0.2.0/local-docs-mcp_v0.2.0_linux_arm64.tar.gz"
-      sha256 "9fddebcf097e495810cf6981b4bf6834e9e3759571a165c293db5858e9ab6cdf"
+      url "https://github.com/umputun/local-docs-mcp/releases/download/v0.2.1/local-docs-mcp_v0.2.1_linux_arm64.tar.gz"
+      sha256 "3856b368542511d9694ca3654271e06dc1f5b37ac58fc49b01fb6ae771daa057"
 
       def install
         bin.install "local-docs-mcp"
+        bash_completion.install "completions/local-docs-mcp.bash" => "local-docs-mcp"
+        zsh_completion.install "completions/local-docs-mcp.zsh" => "_local-docs-mcp"
+        fish_completion.install "completions/local-docs-mcp.fish" => "local-docs-mcp.fish"
       end
     end
   end
