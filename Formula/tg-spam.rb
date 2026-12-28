@@ -5,13 +5,13 @@
 class TgSpam < Formula
   desc "tg-spam is a self-hosted Telegram bot fighting spam like no tomorrow."
   homepage "https://tg-spam.umputun.dev"
-  version "1.29.1"
+  version "1.30.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/umputun/tg-spam/releases/download/v1.29.1/tg-spam_v1.29.1_macos_x86_64.tar.gz"
-      sha256 "e972f176c1b4c89a8b38bf03ce0b61a50ef3752651b49e1ffe668608a414710f"
+      url "https://github.com/umputun/tg-spam/releases/download/v1.30.0/tg-spam_v1.30.0_macos_x86_64.tar.gz"
+      sha256 "b39145453c9405d655b3e3a9bcb535f1781a255de577d64c2d7bb633a5b40463"
 
       def install
         bin.install "tg-spam"
@@ -21,8 +21,8 @@ class TgSpam < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/umputun/tg-spam/releases/download/v1.29.1/tg-spam_v1.29.1_macos_arm64.tar.gz"
-      sha256 "d87a446751669b05316caa6ed98486a89ba669c073ec3695e003913c79aed6d2"
+      url "https://github.com/umputun/tg-spam/releases/download/v1.30.0/tg-spam_v1.30.0_macos_arm64.tar.gz"
+      sha256 "a19e30b8f94c71134a480f23e5a34eb63ea76d8545659c25f016f8bd56fdd991"
 
       def install
         bin.install "tg-spam"
@@ -35,8 +35,8 @@ class TgSpam < Formula
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/umputun/tg-spam/releases/download/v1.29.1/tg-spam_v1.29.1_linux_x86_64.tar.gz"
-      sha256 "e1828f377ba93064604686d04a0a7979777f47869138841ac4fc6c99dbfe244b"
+      url "https://github.com/umputun/tg-spam/releases/download/v1.30.0/tg-spam_v1.30.0_linux_x86_64.tar.gz"
+      sha256 "f9f66f1b19997e84709049e2168b174b8e2748e88105cd1cc8625a2ef74602cf"
 
       def install
         bin.install "tg-spam"
@@ -46,8 +46,8 @@ class TgSpam < Formula
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/umputun/tg-spam/releases/download/v1.29.1/tg-spam_v1.29.1_linux_arm.tar.gz"
-      sha256 "a60b5c1299b28bd5b201deda548b847f44b60aa86b7f0b72e006fdf996498acb"
+      url "https://github.com/umputun/tg-spam/releases/download/v1.30.0/tg-spam_v1.30.0_linux_arm.tar.gz"
+      sha256 "aa91e2a09291322268c352fcc687bbfd12a17d3227177d7c87aa1b2359cb5ef6"
 
       def install
         bin.install "tg-spam"
@@ -57,8 +57,8 @@ class TgSpam < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/umputun/tg-spam/releases/download/v1.29.1/tg-spam_v1.29.1_linux_arm64.tar.gz"
-      sha256 "4c1ec80feeb51e577307ca849913ce94bc81f0fcd93ee316cf6a0ca378f38f6a"
+      url "https://github.com/umputun/tg-spam/releases/download/v1.30.0/tg-spam_v1.30.0_linux_arm64.tar.gz"
+      sha256 "15a80a51579ee736aee3a6c39fa064be882e1f42fbad06fa69934c27a886e16e"
 
       def install
         bin.install "tg-spam"
