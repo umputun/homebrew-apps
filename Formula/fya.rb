@@ -5,21 +5,21 @@
 class Fya < Formula
   desc "Claude Code print-mode wrapper backed by an interactive PTY session"
   homepage "https://github.com/umputun/fya"
-  version "0.4.0"
+  version "0.4.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/umputun/fya/releases/download/v0.4.0/fya_0.4.0_darwin_amd64.tar.gz"
-      sha256 "190087c087422bdb0628b51085442849cc2b4cc6a517052eaaa4d5c748eeb274"
+      url "https://github.com/umputun/fya/releases/download/v0.4.1/fya_0.4.1_darwin_amd64.tar.gz"
+      sha256 "72e6edb1b3dc00a330fc2f57ed7b235eba9f90e362d696a540d14f29a30674f4"
 
       define_method(:install) do
         bin.install "fya"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/umputun/fya/releases/download/v0.4.0/fya_0.4.0_darwin_arm64.tar.gz"
-      sha256 "802e037c1f410b425cbb7796d3894c361d2061f1507d6f81b7998488fb8fdc9c"
+      url "https://github.com/umputun/fya/releases/download/v0.4.1/fya_0.4.1_darwin_arm64.tar.gz"
+      sha256 "d48a40c79bf26cbb33ec67d681a92c4b5b02c5ab70314aa6bff8f96a5c494362"
 
       define_method(:install) do
         bin.install "fya"
@@ -29,15 +29,15 @@ class Fya < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/umputun/fya/releases/download/v0.4.0/fya_0.4.0_linux_amd64.tar.gz"
-      sha256 "5cbb4d3810aa25353d635ee2f1464a2fcdc13a6abd80af3b8b7f73bcce7c05bc"
+      url "https://github.com/umputun/fya/releases/download/v0.4.1/fya_0.4.1_linux_amd64.tar.gz"
+      sha256 "e9356fe424923f27e2f03f4f18ea7be380dc6caaf02fd02a9536ce03d74e5c4e"
       define_method(:install) do
         bin.install "fya"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/umputun/fya/releases/download/v0.4.0/fya_0.4.0_linux_arm64.tar.gz"
-      sha256 "6ac93118b5aecca7fefc6b6aea3b6630d686db671c5f4eb46e1e073bd7b4205b"
+      url "https://github.com/umputun/fya/releases/download/v0.4.1/fya_0.4.1_linux_arm64.tar.gz"
+      sha256 "0c9db0e27c5ac959fd0c0a44a36fa5cafe7c304c9018e6ce4b297c6137ec3f84"
       define_method(:install) do
         bin.install "fya"
       end
