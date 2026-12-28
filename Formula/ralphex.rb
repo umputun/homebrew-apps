@@ -5,13 +5,13 @@
 class Ralphex < Formula
   desc "Autonomous plan execution with Claude Code"
   homepage "https://github.com/umputun/ralphex"
-  version "1.7.0"
+  version "1.8.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/umputun/ralphex/releases/download/v1.7.0/ralphex_1.7.0_darwin_amd64.tar.gz"
-      sha256 "23cf4c1c592c3b24e96e2b4c00dc828e4116f78deed2bebcd3eb1b09030d995c"
+      url "https://github.com/umputun/ralphex/releases/download/v1.8.0/ralphex_1.8.0_darwin_amd64.tar.gz"
+      sha256 "0737a04ea36f2e401e664d4e7ff9d93bc976c195849c6e695a2c856eee3762ed"
 
       define_method(:install) do
         bin.install "ralphex"
@@ -21,8 +21,8 @@ class Ralphex < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/umputun/ralphex/releases/download/v1.7.0/ralphex_1.7.0_darwin_arm64.tar.gz"
-      sha256 "c6c437919ffdf624d54fe24cc8fb20ba7c0511f3b44091533a55b72b1b47c6d2"
+      url "https://github.com/umputun/ralphex/releases/download/v1.8.0/ralphex_1.8.0_darwin_arm64.tar.gz"
+      sha256 "3600c19b4e21016ff1970bb8bc30b795757b56b8e9688889a95971e0633aaa42"
 
       define_method(:install) do
         bin.install "ralphex"
@@ -35,8 +35,8 @@ class Ralphex < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/umputun/ralphex/releases/download/v1.7.0/ralphex_1.7.0_linux_amd64.tar.gz"
-      sha256 "c447c868dfcdbf4a0d09b8dd1c794261c0c81bd690d4672bbcb3ecd13a5a220c"
+      url "https://github.com/umputun/ralphex/releases/download/v1.8.0/ralphex_1.8.0_linux_amd64.tar.gz"
+      sha256 "acc33976869240e8087bc15056cba5086ec2ada1d948ba0a32cf3bed7167319e"
       define_method(:install) do
         bin.install "ralphex"
         bash_completion.install "completions/ralphex.bash" => "ralphex"
@@ -45,8 +45,8 @@ class Ralphex < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/umputun/ralphex/releases/download/v1.7.0/ralphex_1.7.0_linux_arm64.tar.gz"
-      sha256 "f8f0478c2cbe3fed68b15c5d874ce65a287ead2573b2b904821f3a7cf8d9a02c"
+      url "https://github.com/umputun/ralphex/releases/download/v1.8.0/ralphex_1.8.0_linux_arm64.tar.gz"
+      sha256 "b6252b72eaabd027187babc5c69b0e330d6613ecbf8d0f91d0ce5f0c50b72397"
       define_method(:install) do
         bin.install "ralphex"
         bash_completion.install "completions/ralphex.bash" => "ralphex"
