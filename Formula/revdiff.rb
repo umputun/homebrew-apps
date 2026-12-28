@@ -5,13 +5,13 @@
 class Revdiff < Formula
   desc "TUI for reviewing diffs, files, and documents with inline annotations"
   homepage "https://github.com/umputun/revdiff"
-  version "1.15.0"
+  version "1.16.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/umputun/revdiff/releases/download/v1.15.0/revdiff_1.15.0_darwin_amd64.tar.gz"
-      sha256 "11cb22a12693359e2750d3005667d1762c41c5e86a063ae75509598b6bd22b2f"
+      url "https://github.com/umputun/revdiff/releases/download/v1.16.0/revdiff_1.16.0_darwin_amd64.tar.gz"
+      sha256 "7a39f8d9ba5240e8042b4b015b57de4c1d3347067abd2a2700fb9b0ca94f9b8d"
 
       define_method(:install) do
         bin.install "revdiff"
@@ -21,8 +21,8 @@ class Revdiff < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/umputun/revdiff/releases/download/v1.15.0/revdiff_1.15.0_darwin_arm64.tar.gz"
-      sha256 "56e7300ebf5b0f89960c04cc1b7d63926ecdadb31efbbb8bae91f3977b507bdf"
+      url "https://github.com/umputun/revdiff/releases/download/v1.16.0/revdiff_1.16.0_darwin_arm64.tar.gz"
+      sha256 "42da1bd7f56e88f4c82bebfed02df15e813d5479646ffa97fda1fd1a8787562e"
 
       define_method(:install) do
         bin.install "revdiff"
@@ -35,8 +35,8 @@ class Revdiff < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/umputun/revdiff/releases/download/v1.15.0/revdiff_1.15.0_linux_amd64.tar.gz"
-      sha256 "d2bfcdeb5bd14011d487d57d4c9dc061a2c5e6fbda9658aa4636f3eaa3aefbe8"
+      url "https://github.com/umputun/revdiff/releases/download/v1.16.0/revdiff_1.16.0_linux_amd64.tar.gz"
+      sha256 "040b37cb3f36c28b99e7cee432fba5b6e03e1cf62b44bbd1a0d333088bde6c69"
       define_method(:install) do
         bin.install "revdiff"
         bash_completion.install "completions/revdiff.bash" => "revdiff"
@@ -45,8 +45,8 @@ class Revdiff < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/umputun/revdiff/releases/download/v1.15.0/revdiff_1.15.0_linux_arm64.tar.gz"
-      sha256 "25015da7ed2f34cbf04b543013f5345b6de36c5b7c9e53aba7931e54aabcbf4e"
+      url "https://github.com/umputun/revdiff/releases/download/v1.16.0/revdiff_1.16.0_linux_arm64.tar.gz"
+      sha256 "a9c3398353bf688c8219726080df897232f3606f30ff6a96b317ca5ee8ad8d44"
       define_method(:install) do
         bin.install "revdiff"
         bash_completion.install "completions/revdiff.bash" => "revdiff"
