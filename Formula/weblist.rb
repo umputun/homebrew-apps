@@ -5,13 +5,13 @@
 class Weblist < Formula
   desc "weblist is a self-hosted web service to access local files and folders"
   homepage "https://weblist.umputun.dev"
-  version "0.23.4"
+  version "0.24.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/umputun/weblist/releases/download/v0.23.4/weblist_v0.23.4_macos_x86_64.tar.gz"
-      sha256 "a16cdee6641ef836fbe20ba6105ecf575448788c55f1b5d44ed086ffe83eae33"
+      url "https://github.com/umputun/weblist/releases/download/v0.24.0/weblist_v0.24.0_macos_x86_64.tar.gz"
+      sha256 "57c90dc07ed7196b37c8db8b7ffe4a9762072f0f7e4b3faaf2a7e1e687996ca5"
 
       def install
         bin.install "weblist"
@@ -21,8 +21,8 @@ class Weblist < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/umputun/weblist/releases/download/v0.23.4/weblist_v0.23.4_macos_arm64.tar.gz"
-      sha256 "eb1b5b0d435ffd4f167c1fdf93f3506bf2ef2fefcd91be7e7fc0aeb69694029b"
+      url "https://github.com/umputun/weblist/releases/download/v0.24.0/weblist_v0.24.0_macos_arm64.tar.gz"
+      sha256 "1d962a513bb864b406457d1df88e2024ce3d16e5f0cc0afd238ae41355edec25"
 
       def install
         bin.install "weblist"
@@ -35,8 +35,8 @@ class Weblist < Formula
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/umputun/weblist/releases/download/v0.23.4/weblist_v0.23.4_linux_x86_64.tar.gz"
-      sha256 "ad8d31c55c09b91f249d910707a7f7f6c49f2bc944fbce00ad6deb0f4c891e07"
+      url "https://github.com/umputun/weblist/releases/download/v0.24.0/weblist_v0.24.0_linux_x86_64.tar.gz"
+      sha256 "acaec0861ad8a7ac24a60dbc29ffa7cfa53ef6c4d855bc4369b73cc9691e6357"
 
       def install
         bin.install "weblist"
@@ -46,8 +46,8 @@ class Weblist < Formula
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/umputun/weblist/releases/download/v0.23.4/weblist_v0.23.4_linux_arm.tar.gz"
-      sha256 "78aeaa0d70daefc41515f5b789c97b4611908115fdce3077423c0f33f45bc174"
+      url "https://github.com/umputun/weblist/releases/download/v0.24.0/weblist_v0.24.0_linux_arm.tar.gz"
+      sha256 "58fb92ac6b5c782f879883fbfbeb045a28da7be7cf5d84ec4eadc14e424d16d1"
 
       def install
         bin.install "weblist"
@@ -57,8 +57,8 @@ class Weblist < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/umputun/weblist/releases/download/v0.23.4/weblist_v0.23.4_linux_arm64.tar.gz"
-      sha256 "692ab015f2ef22609a8c39966fa693b379f66eef77425039a5bad99b96322de4"
+      url "https://github.com/umputun/weblist/releases/download/v0.24.0/weblist_v0.24.0_linux_arm64.tar.gz"
+      sha256 "748070882c1e94edcfbbb3968d7bd63724d9242d21f076a16eb5a0f4cf4a6591"
 
       def install
         bin.install "weblist"
