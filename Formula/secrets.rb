@@ -5,13 +5,13 @@
 class Secrets < Formula
   desc "Self-hosted service for sharing encrypted secrets with one-time access"
   homepage "https://github.com/umputun/secrets"
-  version "2.2.6"
+  version "2.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/umputun/secrets/releases/download/v2.2.6/secrets_v2.2.6_macos_x86_64.tar.gz"
-      sha256 "1507dc4523fe20da6eab7f342b0cc1831714500aa994949add10d8e14ef52107"
+      url "https://github.com/umputun/secrets/releases/download/v2.3.0/secrets_v2.3.0_macos_x86_64.tar.gz"
+      sha256 "56d94f637bef1edd2cdbb5eb6256c81d2a4f6009177fa2d7cd638efd3a6c8757"
 
       def install
         bin.install "secrets"
@@ -21,8 +21,8 @@ class Secrets < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/umputun/secrets/releases/download/v2.2.6/secrets_v2.2.6_macos_arm64.tar.gz"
-      sha256 "d255ddd133d821ceaaff73e7c658b492ac3072ac701540bde1a460a5c9a3121d"
+      url "https://github.com/umputun/secrets/releases/download/v2.3.0/secrets_v2.3.0_macos_arm64.tar.gz"
+      sha256 "d120db74d1164b175362156aa2338e0e57ae04c6d934b2963d205536a575a84b"
 
       def install
         bin.install "secrets"
@@ -35,8 +35,8 @@ class Secrets < Formula
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/umputun/secrets/releases/download/v2.2.6/secrets_v2.2.6_linux_x86_64.tar.gz"
-      sha256 "404fb4ae401c298c6a1bc33c3087bf2698c08a95da40ddae45e91b1ea6ee8577"
+      url "https://github.com/umputun/secrets/releases/download/v2.3.0/secrets_v2.3.0_linux_x86_64.tar.gz"
+      sha256 "afe2c08e7821793f12b473eac46a2f0af916655ded94bf30e3eb15c6149b110f"
 
       def install
         bin.install "secrets"
@@ -46,8 +46,8 @@ class Secrets < Formula
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/umputun/secrets/releases/download/v2.2.6/secrets_v2.2.6_linux_arm.tar.gz"
-      sha256 "8a96b460952f11e783c1dd80b27316c6f2b0cf4e689503cd70abc2e1c7ab3503"
+      url "https://github.com/umputun/secrets/releases/download/v2.3.0/secrets_v2.3.0_linux_arm.tar.gz"
+      sha256 "a5c3f5a64430c3476316db55b2a6fce09131ac7d366b80496aa85b07499d73b3"
 
       def install
         bin.install "secrets"
@@ -57,8 +57,8 @@ class Secrets < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/umputun/secrets/releases/download/v2.2.6/secrets_v2.2.6_linux_arm64.tar.gz"
-      sha256 "9cef159cdb6b035f32f3e661b2648d1f2d62074f2897d7da07daa32cd878945c"
+      url "https://github.com/umputun/secrets/releases/download/v2.3.0/secrets_v2.3.0_linux_arm64.tar.gz"
+      sha256 "36079b850e241ccc01699e1a5e4a24a468814927e63f1674459a6b063b53afd4"
 
       def install
         bin.install "secrets"
