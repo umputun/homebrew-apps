@@ -5,13 +5,13 @@
 class Cronn < Formula
   desc "Cronn is a crontab jobs scheduler with some nice extras. It allows to run commands on specified time intervals and can be used directly as well as from a container."
   homepage "https://cronn.umputun.dev"
-  version "1.18.1"
+  version "1.19.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/umputun/cronn/releases/download/v1.18.1/cronn_v1.18.1_macos_x86_64.tar.gz"
-      sha256 "50f30c0c11dc43d3f3d0900d2a287b6f805a98e33733238c9e2b4619ece48871"
+      url "https://github.com/umputun/cronn/releases/download/v1.19.0/cronn_v1.19.0_macos_x86_64.tar.gz"
+      sha256 "84a160b4b9774eb2b3d3773396d3121ebfbfe5541c535b04210b92e96841f9fd"
 
       def install
         bin.install "cronn"
@@ -21,8 +21,8 @@ class Cronn < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/umputun/cronn/releases/download/v1.18.1/cronn_v1.18.1_macos_arm64.tar.gz"
-      sha256 "4a33e61d2a25b13e4bea52471fd9e98c32ad1edd45cc1e6babb296cf0c1f35d7"
+      url "https://github.com/umputun/cronn/releases/download/v1.19.0/cronn_v1.19.0_macos_arm64.tar.gz"
+      sha256 "1b6b688a4b97dc078da354b317801852792f0fb7628054d07c6186e9ddb10cc8"
 
       def install
         bin.install "cronn"
@@ -35,8 +35,8 @@ class Cronn < Formula
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/umputun/cronn/releases/download/v1.18.1/cronn_v1.18.1_linux_x86_64.tar.gz"
-      sha256 "e6445d3762d7a444d16e26d674418aaf0ce5ce56ad988a1a18d247628f794e7b"
+      url "https://github.com/umputun/cronn/releases/download/v1.19.0/cronn_v1.19.0_linux_x86_64.tar.gz"
+      sha256 "6c3aae2e9775e33944e2f89614c4e2435c546cc217536c094d113c5218a1d4ee"
 
       def install
         bin.install "cronn"
@@ -46,8 +46,8 @@ class Cronn < Formula
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/umputun/cronn/releases/download/v1.18.1/cronn_v1.18.1_linux_arm.tar.gz"
-      sha256 "645b1f5d63817e92d33840ac98cd6d4d4cda6ea5d1da3baf0fb4a4a9ccec2ac1"
+      url "https://github.com/umputun/cronn/releases/download/v1.19.0/cronn_v1.19.0_linux_arm.tar.gz"
+      sha256 "be3123ca0145a3fa1c31d473212bb991ac10e3c773c7927d3b0e76107eda18c4"
 
       def install
         bin.install "cronn"
@@ -57,8 +57,8 @@ class Cronn < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/umputun/cronn/releases/download/v1.18.1/cronn_v1.18.1_linux_arm64.tar.gz"
-      sha256 "48e33f967d5d88150cd2df9cb7b13a37ca298a7f713e2f14d385944b4c304392"
+      url "https://github.com/umputun/cronn/releases/download/v1.19.0/cronn_v1.19.0_linux_arm64.tar.gz"
+      sha256 "970e0fd27cd405e048a3eb678e1963da26fa53420a30a53b8f856cb4b30bc226"
 
       def install
         bin.install "cronn"
