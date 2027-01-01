@@ -7,25 +7,25 @@ cask "revmux" do
     end
   end
 
-  version "0.6.0"
+  version "0.7.0"
 
   on_macos do
     on_arm do
-      sha256 "eac17440ac1589951a6edcc393c045d3c1bf661f70df113083844d6abd32961d"
+      sha256 "3dbfb110eeb42ef4a71a0846069c2c7abe6cb0937a2e288752a753a099d71a56"
       url "https://github.com/umputun/revmux/releases/download/v#{version}/revmux_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "2e5f0861903e78ced3e5c2822bf7a6f82145da2791219b20e37dba29cf5dcd92"
+      sha256 "048ae2b34fb46b555eccb5cac34c01ab212a19c0558d036368555f5fb54129b7"
       url "https://github.com/umputun/revmux/releases/download/v#{version}/revmux_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "a59373460f96b5269a2b51ee823fcc21685fbf9c371c40de6cdf68fb0f3cf76d"
+      sha256 "811249d899467a0acb44be4ef5d09002219001b11a0e0ee970b5c28f322a5582"
       url "https://github.com/umputun/revmux/releases/download/v#{version}/revmux_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d15515dba4aa6e616ade2664589bdde678c5bf62af4c53a79e8702516e5510ad"
+      sha256 "40bb1ebc7b041256265697bae07dd8b1c81364f03db631711a2c422ecfd786e0"
       url "https://github.com/umputun/revmux/releases/download/v#{version}/revmux_#{version}_linux_amd64.tar.gz"
     end
   end
